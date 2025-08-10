@@ -23,7 +23,7 @@ CREATE TABLE interest (
     interest_id INT AUTO_INCREMENT PRIMARY KEY,
     account_id INT,
     principal DECIMAL(10,2) NOT NULL,accounts
-     DECIMAL(5,2) NOT NULL,
+    rate DECIMAL(5,2) NOT NULL,
     time DECIMAL(5,2) NOT NULL,
     interest_amount DECIMAL(10,2) NOT NULL,
     date_applied DATETIME DEFAULT CURRENT_TIMESTAMP,
